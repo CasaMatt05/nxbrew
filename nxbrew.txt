@@ -1,1 +1,4 @@
 nxbrew.net##+js(noeval-if, /chp_?ad/)
+nxbrew.net##+js(nano-setInterval-booster)
+nxbrew.net##+js(nano-windowopen-defuser)
+nxbrew.net##+js(abort-on-property-read, open)
